@@ -4,42 +4,34 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Pizza Lazza Kapaklı · Buyram Buyram Pizza!</title>
-<meta name="description" content="Pizza Lazza Kapaklı — Taş fırın lezzetinde taptaze pizzalar ve kaçırılmayacak menü kampanyaları. Sipariş: (0282) 265 20 04. Fiyatlara KDV dahildir." />
-<meta name="theme-color" content="#141110" />
+<meta name="description" content="Pizza Lazza Kapaklı — Taptaze pizzalar ve kaçırılmayacak menü kampanyaları. Sipariş: (0282) 265 20 04. İnönü Mah. Saray Cd. No:2A Kapaklı/Tekirdağ. Fiyatlara KDV dahildir." />
+<meta name="theme-color" content="#0e1a12" />
 <meta property="og:type" content="restaurant" />
 <meta property="og:title" content="Pizza Lazza Kapaklı · Buyram Buyram Pizza!" />
 <meta property="og:description" content="Kaçırılmayacak menü kampanyaları — Sipariş: (0282) 265 20 04" />
-<meta property="og:image" content="assets/pepperoni.jpg" />
+<meta property="og:image" content="assets/menu/756.webp" />
 <meta property="og:locale" content="tr_TR" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%95%3C/text%3E%3C/svg%3E" />
 
 <style>
   :root{
-    --bg:#141110; --bg2:#1b1512; --card:#211a15; --card2:#271f19;
+    --bg:#0e1a12; --bg2:#122016; --card:#16261a; --card2:#1c2f22;
+    --green:#1f9d54; --green-d:#0c5a2f; --green-dd:#083c20;
     --line:rgba(255,255,255,.09);
-    --cream:#f7efe3; --muted:#b6a58f;
-    --gold:#e7b45c; --gold2:#f6d191;
-    --red:#e0523c; --green:#1f9d54;
-    --radius:20px;
-    --shadow:0 30px 60px -30px rgba(0,0,0,.75);
+    --cream:#f5f0e6; --muted:#a9b8ac;
+    --gold:#f0c060; --gold2:#ffdf9a; --red:#e0523c;
+    --stage1:#fff7ea; --stage2:#f0e0c4;
+    --radius:22px; --shadow:0 30px 60px -28px rgba(0,0,0,.8);
     --ease:cubic-bezier(.22,.61,.36,1);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{
-    font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-    background:var(--bg); color:var(--cream); line-height:1.6; overflow-x:hidden;
-    -webkit-font-smoothing:antialiased;
-  }
-  /* film grain */
-  body::before{
-    content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.045;mix-blend-mode:overlay;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
+  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
   h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.08;letter-spacing:-.5px;font-weight:600}
   a{color:inherit;text-decoration:none}
   img{display:block;max-width:100%}
@@ -48,134 +40,116 @@
   .kicker{display:inline-flex;align-items:center;gap:9px;font-size:.72rem;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--gold)}
   .kicker::before{content:"";width:26px;height:1px;background:var(--gold);opacity:.7}
 
-  /* ---------- NAV ---------- */
-  nav{position:sticky;top:0;z-index:40;background:rgba(20,17,16,.72);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:13px 0}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:40;background:rgba(14,26,18,.8);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
   .logo{display:flex;align-items:center;gap:11px;font-family:'Fraunces';font-weight:700;font-size:1.2rem}
-  .logo .seal{width:38px;height:38px;border-radius:50%;background:conic-gradient(from 200deg,var(--green),#0f6e39 60%,var(--green));display:grid;place-items:center;font-size:1.15rem;box-shadow:0 0 0 2px rgba(231,180,92,.5),inset 0 2px 6px rgba(255,255,255,.2)}
-  .logo small{display:block;font-family:'Plus Jakarta Sans';font-weight:600;font-size:.6rem;letter-spacing:3px;color:var(--gold);margin-top:-2px}
-  .nav-call{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#2b1c05;font-weight:800;font-size:.9rem;padding:10px 17px;border-radius:100px;transition:transform .15s var(--ease),box-shadow .2s}
-  .nav-call:hover{transform:translateY(-2px);box-shadow:0 10px 22px -8px rgba(231,180,92,.6)}
+  .logo .seal{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#28b866,var(--green-d));display:grid;place-items:center;font-size:1.2rem;box-shadow:0 0 0 2px rgba(240,192,96,.55),inset 0 2px 6px rgba(255,255,255,.25)}
+  .logo small{display:block;font-family:'Plus Jakarta Sans';font-weight:600;font-size:.58rem;letter-spacing:3px;color:var(--gold);margin-top:-2px}
+  .nav-call{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3b2600;font-weight:800;font-size:.9rem;padding:10px 17px;border-radius:100px;transition:transform .15s var(--ease),box-shadow .2s}
+  .nav-call:hover{transform:translateY(-2px);box-shadow:0 10px 22px -8px rgba(240,192,96,.6)}
 
-  /* ---------- HERO ---------- */
-  .hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden;padding:70px 0}
-  .hero-bg{position:absolute;inset:0;z-index:0}
-  .hero-bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);animation:kb 22s ease-in-out infinite alternate}
-  @keyframes kb{to{transform:scale(1.16) translateX(-2%)}}
-  .hero-bg::after{content:"";position:absolute;inset:0;background:
-     linear-gradient(90deg,rgba(15,12,11,.96) 0%,rgba(15,12,11,.82) 42%,rgba(15,12,11,.35) 75%,rgba(15,12,11,.6) 100%),
-     linear-gradient(0deg,var(--bg) 2%,transparent 30%)}
-  .hero .wrap{position:relative;z-index:3;max-width:640px}
-  .hero .badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
-  .pill{display:inline-flex;align-items:center;gap:7px;font-size:.76rem;font-weight:600;color:var(--cream);
-    background:rgba(255,255,255,.07);border:1px solid var(--line);padding:7px 13px;border-radius:100px;backdrop-filter:blur(6px)}
-  .hero h1{font-size:clamp(3rem,11vw,6rem);font-weight:700;letter-spacing:-2px}
-  .hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,#c9873a);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
-  .hero p.lead{font-size:clamp(1.05rem,3.6vw,1.3rem);color:var(--muted);max-width:40ch;margin:20px 0 30px}
-  .cta{display:flex;flex-wrap:wrap;gap:13px}
-  .btn{display:inline-flex;align-items:center;gap:11px;padding:16px 26px;border-radius:100px;font-weight:800;font-size:1.05rem;border:none;cursor:pointer;transition:transform .16s var(--ease),box-shadow .25s,background .2s}
+  /* HERO */
+  .hero{position:relative;overflow:hidden;padding:52px 0 60px;background:
+     radial-gradient(90% 70% at 78% 34%,rgba(240,192,96,.22),transparent 60%),
+     radial-gradient(120% 90% at 100% 0,rgba(31,157,84,.28),transparent 55%),
+     linear-gradient(180deg,var(--bg2),var(--bg))}
+  .hero-inner{display:grid;gap:20px;align-items:center;grid-template-columns:1fr}
+  @media(min-width:900px){.hero{padding:20px 0 40px}.hero-inner{grid-template-columns:1.05fr .95fr;min-height:82vh}}
+  .hero-copy{position:relative;z-index:3}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .pill{display:inline-flex;align-items:center;gap:7px;font-size:.75rem;font-weight:600;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:7px 13px;border-radius:100px;backdrop-filter:blur(6px)}
+  .hero h1{font-size:clamp(2.9rem,10vw,5.4rem);font-weight:700;letter-spacing:-2px}
+  .hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold2),var(--gold) 50%,#d59a2f);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:clamp(1.02rem,3.4vw,1.25rem);color:var(--muted);max-width:42ch;margin:18px 0 28px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:11px;padding:16px 25px;border-radius:100px;font-weight:800;font-size:1.03rem;border:none;cursor:pointer;transition:transform .16s var(--ease),box-shadow .25s,background .2s}
   .btn:active{transform:scale(.96)}
-  .btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2b1c05;box-shadow:0 16px 34px -14px rgba(231,180,92,.75)}
-  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(231,180,92,.9)}
+  .btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3b2600;box-shadow:0 16px 34px -14px rgba(240,192,96,.8)}
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 22px 42px -14px rgba(240,192,96,.95)}
   .btn-line{background:rgba(255,255,255,.05);color:var(--cream);border:1.5px solid rgba(255,255,255,.28)}
   .btn-line:hover{background:rgba(255,255,255,.12)}
-  .hero-scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:3;color:var(--muted);font-size:.72rem;letter-spacing:2px;display:flex;flex-direction:column;align-items:center;gap:6px;opacity:.8}
-  .hero-scroll .m{width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:sd 1.8s ease-in-out infinite}
-  @keyframes sd{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+  .hero-art{position:relative;z-index:2}
+  .hero-art .glow{position:absolute;inset:-6% -10%;background:radial-gradient(circle at 55% 50%,rgba(240,192,96,.4),transparent 62%);filter:blur(6px);z-index:-1}
+  .hero-art img{width:100%;filter:drop-shadow(0 40px 45px rgba(0,0,0,.55));animation:float 6s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-14px) rotate(.4deg)}}
+  .hero-tag{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;font-weight:800;font-size:.82rem;padding:9px 16px;border-radius:100px;box-shadow:0 12px 26px -10px rgba(224,82,60,.85);position:absolute;top:6%;left:0;z-index:4;animation:pop 3s ease-in-out infinite}
+  @keyframes pop{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 
-  /* ---------- MARQUEE STRIP ---------- */
-  .strip{background:var(--gold);color:#2b1c05;overflow:hidden;border-top:1px solid rgba(0,0,0,.1)}
-  .marq{display:flex;gap:38px;white-space:nowrap;padding:13px 0;font-family:'Fraunces';font-weight:600;font-size:1rem;width:max-content;animation:scrollx 26s linear infinite}
-  .marq span{display:inline-flex;align-items:center;gap:38px}
-  .marq b{font-weight:600}
+  /* MARQUEE */
+  .strip{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));color:#3b2600;overflow:hidden}
+  .marq{display:flex;width:max-content;white-space:nowrap;padding:12px 0;font-family:'Fraunces';font-weight:600;font-size:1rem;animation:scrollx 28s linear infinite}
+  .marq span{padding:0 22px}
   @keyframes scrollx{to{transform:translateX(-50%)}}
 
-  /* ---------- SECTION ---------- */
-  section.pad{padding:clamp(56px,9vw,104px) 0}
-  .head{max-width:640px;margin-bottom:44px}
-  .head h2{font-size:clamp(2.1rem,7vw,3.4rem);margin:14px 0 12px}
-  .head p{color:var(--muted);font-size:1.05rem}
+  /* SECTIONS */
+  section.pad{padding:clamp(52px,8vw,96px) 0}
   #menu{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+  #extra{background:var(--bg2)}
+  .head{max-width:640px;margin-bottom:38px}
+  .head h2{font-size:clamp(2rem,7vw,3.3rem);margin:13px 0 12px}
+  .head p{color:var(--muted);font-size:1.04rem}
 
-  /* ---------- MENU CARDS ---------- */
-  .menu-grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+  /* MENU CARDS */
+  .grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
   .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
-  .card:hover{transform:translateY(-8px);border-color:rgba(231,180,92,.5);box-shadow:var(--shadow)}
-  .card.hot{grid-column:span 1;border-color:rgba(231,180,92,.4)}
-  .card-img{position:relative;aspect-ratio:4/3;overflow:hidden}
-  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-  .card:hover .card-img img{transform:scale(1.09)}
-  .card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--card) 3%,transparent 55%)}
-  .menu-no{position:absolute;top:12px;left:12px;z-index:2;background:rgba(20,17,16,.72);backdrop-filter:blur(4px);border:1px solid var(--line);color:var(--gold);font-size:.68rem;font-weight:800;letter-spacing:2px;padding:6px 11px;border-radius:100px}
-  .ribbon{position:absolute;top:12px;right:12px;z-index:2;background:var(--red);color:#fff;font-size:.66rem;font-weight:800;letter-spacing:1px;padding:6px 12px;border-radius:100px;box-shadow:0 6px 14px -6px rgba(224,82,60,.8)}
-  .price{position:absolute;right:14px;bottom:-20px;z-index:3;font-family:'Fraunces';font-weight:700;font-size:1.7rem;color:#2b1c05;background:linear-gradient(180deg,var(--gold2),var(--gold));padding:7px 16px;border-radius:14px;box-shadow:0 12px 24px -10px rgba(0,0,0,.7)}
-  .price small{font-size:.72rem;font-weight:700}
-  .card-body{padding:26px 20px 22px;display:flex;flex-direction:column;gap:14px;flex:1}
-  .card-body h3{font-size:1.4rem}
-  .card-body ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-  .card-body li{display:flex;gap:9px;font-size:.93rem;color:#d7c9b6}
-  .card-body li::before{content:"";width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--gold);flex:none}
-  .order{margin-top:auto;display:inline-flex;justify-content:center;align-items:center;gap:9px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--cream);font-weight:700;padding:13px;border-radius:13px;transition:background .2s,border-color .2s}
+  .card:hover{transform:translateY(-8px);border-color:rgba(240,192,96,.5);box-shadow:var(--shadow)}
+  .stage{position:relative;aspect-ratio:16/11;background:radial-gradient(120% 110% at 50% 30%,var(--stage1),var(--stage2));display:grid;place-items:center;overflow:hidden}
+  .stage::after{content:"";position:absolute;inset:0;box-shadow:inset 0 -30px 40px -20px rgba(120,80,20,.25),inset 0 0 0 1px rgba(0,0,0,.04)}
+  .stage img{width:86%;height:86%;object-fit:contain;filter:drop-shadow(0 14px 16px rgba(80,50,10,.3));transition:transform .5s var(--ease)}
+  .card:hover .stage img{transform:scale(1.07) rotate(-1deg)}
+  .menu-no{position:absolute;top:12px;left:12px;z-index:2;background:var(--green-d);color:#eafff2;font-size:.66rem;font-weight:800;letter-spacing:2px;padding:6px 11px;border-radius:100px;box-shadow:0 6px 14px -6px rgba(0,0,0,.4)}
+  .ribbon{position:absolute;top:12px;right:12px;z-index:2;background:var(--red);color:#fff;font-size:.64rem;font-weight:800;letter-spacing:.5px;padding:6px 11px;border-radius:100px;box-shadow:0 6px 14px -6px rgba(224,82,60,.8)}
+  .price{position:absolute;right:14px;bottom:12px;z-index:3;font-family:'Fraunces';font-weight:700;font-size:1.55rem;color:#3b2600;background:linear-gradient(180deg,var(--gold2),var(--gold));padding:6px 15px;border-radius:13px;box-shadow:0 12px 22px -10px rgba(0,0,0,.55)}
+  .price small{font-size:.7rem;font-weight:700}
+  .card-body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card-body h3{font-size:1.28rem}
+  .card-body p{color:var(--muted);font-size:.88rem;flex:1}
+  .order{margin-top:6px;display:inline-flex;justify-content:center;align-items:center;gap:9px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--cream);font-weight:700;padding:12px;border-radius:12px;transition:background .2s,border-color .2s}
   .order:hover{background:var(--green);border-color:var(--green);color:#fff}
-  .note{color:var(--muted);font-size:.86rem;margin-top:26px;text-align:center}
+  .note{color:var(--muted);font-size:.85rem;margin-top:24px;text-align:center}
 
-  /* ---------- SIDES ---------- */
-  .sides-grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
-  .side{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:1;border:1px solid var(--line);transition:transform .35s var(--ease)}
-  .side:hover{transform:translateY(-6px)}
-  .side img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-  .side:hover img{transform:scale(1.09)}
-  .side .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,9,8,.92) 6%,rgba(12,9,8,.15) 55%,transparent);display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
-  .side h4{font-family:'Fraunces';font-size:1.25rem;font-weight:600}
-  .side .sp{color:var(--gold);font-weight:800;font-size:1.05rem;margin-top:2px}
-  .side .sd{color:var(--muted);font-size:.8rem}
+  /* SIZES */
+  #sizes{background:linear-gradient(180deg,var(--bg2),var(--bg))}
+  .sizes{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .size{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 20px;text-align:center;transition:border-color .3s,transform .3s}
+  .size:hover{border-color:rgba(240,192,96,.5);transform:translateY(-5px)}
+  .disc{margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 42% 36%,#ffe6a8,#e8b25a 55%,#b9791f);box-shadow:inset 0 -5px 10px rgba(0,0,0,.22),0 10px 20px -8px rgba(0,0,0,.55);border:3px solid rgba(0,0,0,.12)}
+  .size h4{font-family:'Fraunces';font-size:1.4rem;color:var(--gold)}
+  .size span{color:var(--muted);font-size:.92rem}
 
-  /* ---------- SIZES ---------- */
-  #sizes{background:var(--bg2)}
-  .sizes-wrap{display:grid;gap:40px;align-items:center;grid-template-columns:1fr}
-  @media(min-width:860px){.sizes-wrap{grid-template-columns:.9fr 1.1fr}}
-  .sizes-photo{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:4/3}
-  .sizes-photo img{width:100%;height:100%;object-fit:cover}
-  .size-list{display:flex;flex-direction:column;gap:14px}
-  .size-row{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:border-color .3s,transform .3s}
-  .size-row:hover{border-color:rgba(231,180,92,.5);transform:translateX(6px)}
-  .disc{flex:none;border-radius:50%;background:radial-gradient(circle at 42% 38%,#ffe4a3,#e8b25a 55%,#b9791f);box-shadow:inset 0 -4px 8px rgba(0,0,0,.25),0 8px 16px -8px rgba(0,0,0,.6);border:2px solid rgba(0,0,0,.15)}
-  .size-row b{font-family:'Fraunces';font-size:1.3rem;font-weight:600}
-  .size-row span{color:var(--muted);font-size:.9rem;display:block}
-
-  /* ---------- CONTACT ---------- */
-  #contact{background:linear-gradient(180deg,var(--bg2),var(--bg))}
-  .contact-grid{display:grid;gap:30px;grid-template-columns:1fr}
-  @media(min-width:900px){.contact-grid{grid-template-columns:1fr 1.15fr}}
-  .info{display:flex;flex-direction:column;gap:16px;margin:24px 0}
-  .info .row{display:flex;gap:15px;align-items:flex-start}
+  /* CONTACT */
+  #contact{background:var(--bg2)}
+  .cgrid{display:grid;gap:28px;grid-template-columns:1fr}
+  @media(min-width:900px){.cgrid{grid-template-columns:1fr 1.15fr}}
+  .info{display:flex;flex-direction:column;gap:15px;margin:22px 0}
+  .info .row{display:flex;gap:14px;align-items:flex-start}
   .info .ic{flex:none;width:48px;height:48px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:1.25rem}
-  .info b{display:block;font-family:'Fraunces';font-size:1.1rem;font-weight:600}
-  .info span,.info a{color:var(--muted);font-size:.95rem}
-  .info a.tel{color:var(--gold);font-weight:700;font-size:1.35rem;font-family:'Fraunces'}
-  .callbox{background:linear-gradient(135deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:26px;text-align:center;margin-top:8px}
-  .callbox .btn-gold{width:100%;justify-content:center;font-size:1.35rem;font-family:'Fraunces';padding:18px;animation:pulse 2.4s ease-in-out infinite}
-  @keyframes pulse{0%,100%{box-shadow:0 16px 34px -14px rgba(231,180,92,.75)}50%{box-shadow:0 16px 50px -10px rgba(231,180,92,1)}}
-  .map{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);min-height:340px}
-  .map iframe{width:100%;height:100%;min-height:340px;border:0;display:block;filter:grayscale(.25) contrast(1.05)}
+  .info b{display:block;font-family:'Fraunces';font-size:1.08rem;font-weight:600}
+  .info span,.info a{color:var(--muted);font-size:.94rem}
+  .info a.tel{color:var(--gold);font-weight:700;font-size:1.4rem;font-family:'Fraunces'}
+  .callbox{margin-top:6px}
+  .callbox .btn-gold{width:100%;justify-content:center;font-size:1.3rem;font-family:'Fraunces';padding:17px;animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 16px 34px -14px rgba(240,192,96,.8)}50%{box-shadow:0 16px 50px -10px rgba(240,192,96,1)}}
+  .map{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);min-height:350px}
+  .map iframe{width:100%;height:100%;min-height:350px;border:0;display:block;filter:grayscale(.2) contrast(1.05)}
 
-  /* ---------- FOOTER ---------- */
-  footer{background:#0f0c0b;border-top:1px solid var(--line);padding:46px 0 110px;text-align:center}
-  footer .logo{justify-content:center;margin-bottom:16px}
+  /* FOOTER */
+  footer{background:#0a140d;border-top:1px solid var(--line);padding:44px 0 108px;text-align:center}
+  footer .logo{justify-content:center;margin-bottom:14px}
   .soc{display:flex;gap:12px;justify-content:center;margin:18px 0}
   .soc a{width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:1.05rem;transition:background .25s,transform .25s,color .25s}
-  .soc a:hover{background:var(--gold);color:#2b1c05;transform:translateY(-3px)}
+  .soc a:hover{background:var(--gold);color:#3b2600;transform:translateY(-3px)}
   footer small{color:var(--muted);font-size:.8rem;line-height:1.7;display:block}
 
-  /* ---------- STICKY MOBILE BAR ---------- */
+  /* STICKY BAR */
   .fab{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:50;width:min(94vw,460px);display:flex;gap:10px}
-  .fab a{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;padding:15px;border-radius:16px;font-weight:800;font-size:1rem;box-shadow:0 18px 34px -12px rgba(0,0,0,.7)}
-  .fab .fc{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#2b1c05}
-  .fab .fm{background:rgba(30,24,20,.92);backdrop-filter:blur(8px);color:var(--cream);border:1px solid var(--line)}
+  .fab a{flex:1;display:flex;align-items:center;justify-content:center;gap:9px;padding:15px;border-radius:16px;font-weight:800;font-size:1rem;box-shadow:0 18px 34px -12px rgba(0,0,0,.75)}
+  .fab .fc{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3b2600}
+  .fab .fm{background:rgba(22,38,26,.92);backdrop-filter:blur(8px);color:var(--cream);border:1px solid var(--line)}
   @media(min-width:900px){.fab{display:none}}
 
-  /* reveal */
-  .rv{opacity:0;transform:translateY(30px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
   .rv.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style>
@@ -192,28 +166,33 @@
 
 <!-- HERO -->
 <header class="hero" id="top">
-  <div class="hero-bg"><img src="assets/hero-pizza.jpg" alt="Taze pişmiş peynirli pizza" fetchpriority="high" /></div>
-  <div class="wrap">
-    <div class="badges">
-      <span class="pill">📍 Kapaklı Şubesi</span>
-      <span class="pill">🔥 Taş Fırın Lezzeti</span>
-      <span class="pill">🧾 Fiyatlara KDV Dahil</span>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="badges">
+        <span class="pill">📍 Kapaklı Şubesi</span>
+        <span class="pill">🧾 Fiyatlara KDV Dahil</span>
+        <span class="pill">🕐 10:00 – 02:00</span>
+      </div>
+      <h1>Buyram<br>Buyram <em>Pizza!</em></h1>
+      <p class="lead">Taptaze hamur, bol malzeme ve dakikasında pişen sıcacık pizzalar. Kapaklı Pizza Lazza'da kaçırılmayacak menü kampanyaları seni bekliyor.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+902822652004">📞 Hemen Sipariş Ver</a>
+        <a class="btn btn-line" href="#menu">Menüyü Keşfet</a>
+      </div>
     </div>
-    <h1>Buyram<br>Buyram <em>Pizza!</em></h1>
-    <p class="lead">Taptaze hamur, bol malzeme ve dakikasında pişen sıcacık pizzalar. Kapaklı Pizza Lazza'da kaçırılmayacak menü kampanyaları seni bekliyor.</p>
-    <div class="cta">
-      <a class="btn btn-gold" href="tel:+902822652004">📞 Hemen Sipariş Ver</a>
-      <a class="btn btn-line" href="#menu">Menüyü Keşfet</a>
+    <div class="hero-art">
+      <span class="hero-tag">🔥 En sevilenler 275₺'den başlıyor</span>
+      <div class="glow"></div>
+      <img src="assets/hero.webp" alt="2 Büyük Boy Pizza + Pepsi menüsü" fetchpriority="high" width="1300" height="650" />
     </div>
   </div>
-  <div class="hero-scroll">KAYDIR<div class="m"></div></div>
 </header>
 
 <!-- MARQUEE -->
 <div class="strip">
   <div class="marq">
-    <span><b>🔥 Taze Pişirme</b> • <b>⚡ Hızlı Servis</b> • <b>🥤 Menülerde İçecek Dahil</b> • <b>🍕 Buyram Buyram Lezzet</b> • <b>🧾 KDV Dahil</b> • </span>
-    <span><b>🔥 Taze Pişirme</b> • <b>⚡ Hızlı Servis</b> • <b>🥤 Menülerde İçecek Dahil</b> • <b>🍕 Buyram Buyram Lezzet</b> • <b>🧾 KDV Dahil</b> • </span>
+    <span>🔥 Taze Pişirme</span><span>•</span><span>⚡ Hızlı Servis</span><span>•</span><span>🥤 Menülerde İçecek Dahil</span><span>•</span><span>🍕 Buyram Buyram Lezzet</span><span>•</span><span>🧾 KDV Dahil</span><span>•</span>
+    <span>🔥 Taze Pişirme</span><span>•</span><span>⚡ Hızlı Servis</span><span>•</span><span>🥤 Menülerde İçecek Dahil</span><span>•</span><span>🍕 Buyram Buyram Lezzet</span><span>•</span><span>🧾 KDV Dahil</span><span>•</span>
   </div>
 </div>
 
@@ -226,90 +205,31 @@
       <p>Her menüde iştah kabartan pizzalar ve yanında içecek. Fiyatlarımıza KDV dahildir.</p>
     </div>
 
-    <div class="menu-grid">
+    <div class="grid">
 
       <article class="card rv">
-        <div class="card-img">
-          <span class="menu-no">MENÜ 1</span>
-          <img src="assets/pizza-margherita.jpg" alt="Orta boy pizza" loading="lazy" />
-          <span class="price">275<small> TL</small></span>
-        </div>
-        <div class="card-body">
-          <h3>Orta Boy Pizza</h3>
-          <ul>
-            <li>1 Orta Boy Pizza (25 cm)</li>
-            <li>Ruffles Cips</li>
-            <li>Pepsi Zero Sugar 330 ml</li>
-          </ul>
-          <a class="order" href="tel:+902822652004">📞 Sipariş Ver</a>
-        </div>
-      </article>
-
-      <article class="card hot rv">
-        <div class="card-img">
-          <span class="menu-no">MENÜ 2</span>
-          <span class="ribbon">★ EN ÇOK TERCİH</span>
-          <img src="assets/pizza-slices.jpg" alt="İki orta boy pizza" loading="lazy" />
-          <span class="price">450<small> TL</small></span>
-        </div>
-        <div class="card-body">
-          <h3>2 Orta Boy Pizza</h3>
-          <ul>
-            <li>2 Orta Boy Pizza (25 cm)</li>
-            <li>Pepsi Zero Sugar 1 L</li>
-          </ul>
-          <a class="order" href="tel:+902822652004">📞 Sipariş Ver</a>
-        </div>
+        <div class="stage"><span class="menu-no">MENÜ 1</span><img src="assets/menu/751.webp" alt="Orta Boy Pizza + Ruffles + Pepsi" loading="lazy"><span class="price">275<small>₺</small></span></div>
+        <div class="card-body"><h3>Orta Boy Pizza Menü</h3><p>1 Orta Boy Pizza + Ruffles + Pepsi Zero Sugar (33 cl). Sevilen Tatlar grubunda geçerli.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
       </article>
 
       <article class="card rv">
-        <div class="card-img">
-          <span class="menu-no">MENÜ 3</span>
-          <img src="assets/pepperoni.jpg" alt="Büyük boy pepperoni pizza" loading="lazy" />
-          <span class="price">375<small> TL</small></span>
-        </div>
-        <div class="card-body">
-          <h3>Büyük Boy Pizza</h3>
-          <ul>
-            <li>1 Büyük Boy Pizza (33 cm)</li>
-            <li>Pepsi Zero Sugar 1 L</li>
-          </ul>
-          <a class="order" href="tel:+902822652004">📞 Sipariş Ver</a>
-        </div>
+        <div class="stage"><span class="menu-no">MENÜ 2</span><span class="ribbon">★ EN ÇOK TERCİH</span><img src="assets/menu/396.webp" alt="2 Orta Boy Pizza + Pepsi 1 L" loading="lazy"><span class="price">450<small>₺</small></span></div>
+        <div class="card-body"><h3>2 Orta Boy Pizza</h3><p>2 Adet Orta Boy Pizza + Pepsi Zero Sugar (1 L). Paylaşmalık ikili keyif.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
       </article>
 
       <article class="card rv">
-        <div class="card-img">
-          <span class="menu-no">MENÜ 4</span>
-          <span class="ribbon">👨‍👩‍👧 AİLECEK</span>
-          <img src="assets/pizza-whole.jpg" alt="İki büyük boy pizza" loading="lazy" />
-          <span class="price">650<small> TL</small></span>
-        </div>
-        <div class="card-body">
-          <h3>2 Büyük Boy Pizza</h3>
-          <ul>
-            <li>2 Büyük Boy Pizza (33 cm)</li>
-            <li>Pepsi Zero Sugar 1 L</li>
-          </ul>
-          <a class="order" href="tel:+902822652004">📞 Sipariş Ver</a>
-        </div>
+        <div class="stage"><span class="menu-no">MENÜ 3</span><img src="assets/menu/757.webp" alt="Büyük Boy Pizza + Pepsi 1 L" loading="lazy"><span class="price">375<small>₺</small></span></div>
+        <div class="card-body"><h3>Büyük Boy Pizza</h3><p>1 Büyük Boy Pizza (33 cm) + Pepsi Zero Sugar (1 L). Doyumluk boy.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
       </article>
 
       <article class="card rv">
-        <div class="card-img">
-          <span class="menu-no">MENÜ 5</span>
-          <img src="assets/fries.jpg" alt="Dilediğin yan ürün" loading="lazy" />
-          <span class="price">75<small> TL</small></span>
-        </div>
-        <div class="card-body">
-          <h3>Dilediğin Yan Ürün</h3>
-          <ul>
-            <li>Patates <em>veya</em></li>
-            <li>Çıtır Tavuk Topları <em>veya</em></li>
-            <li>Soğan Halkası</li>
-          </ul>
-          <a class="order" href="tel:+902822652004">📞 Sipariş Ver</a>
-        </div>
+        <div class="stage"><span class="menu-no">MENÜ 4</span><span class="ribbon">👨‍👩‍👧 AİLECEK</span><img src="assets/menu/756.webp" alt="2 Büyük Boy Pizza + Pepsi 1 L" loading="lazy"><span class="price">650<small>₺</small></span></div>
+        <div class="card-body"><h3>2 Büyük Boy Pizza</h3><p>2 Adet Büyük Boy Pizza (33 cm) + Pepsi Zero Sugar (1 L). Aile menüsü.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
+      </article>
+
+      <article class="card rv">
+        <div class="stage"><span class="menu-no">MENÜ 5</span><img src="assets/menu/636.webp" alt="Dilediğin Yan Ürün" loading="lazy"><span class="price">75<small>₺</small></span></div>
+        <div class="card-body"><h3>Dilediğin Yan Ürün</h3><p>Parmak Patates (200 gr) veya Çıtır Tavuk Topları (10 adet) veya Soğan Halkası (8 adet) — 1 sos ile.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
       </article>
 
     </div>
@@ -317,20 +237,36 @@
   </div>
 </section>
 
-<!-- SIDES -->
-<section class="pad" id="yan-urunler">
+<!-- EXTRA MENUS & DESSERTS -->
+<section class="pad" id="extra">
   <div class="wrap">
     <div class="head rv">
-      <span class="kicker">Yanında İyi Gider</span>
-      <h2>Yan Ürünler & <span class="gold">Tatlılar</span></h2>
-      <p>Pizzanın yanına çıtır atıştırmalıklar ve akışkan çikolatalı tatlı.</p>
+      <span class="kicker">Daha Fazlası</span>
+      <h2>Diğer Menüler & <span class="gold">Tatlılar</span></h2>
+      <p>Tek kişilik menülerden akışkan çikolatalı tatlılara kadar hepsi burada.</p>
     </div>
-    <div class="sides-grid">
-      <div class="side rv"><img src="assets/fries.jpg" alt="Patates"/><div class="ov"><h4>Patates</h4><div class="sp">75 TL</div><div class="sd">Çıtır çıtır kızarmış</div></div></div>
-      <div class="side rv"><img src="assets/chicken.jpg" alt="Çıtır Tavuk Topları"/><div class="ov"><h4>Çıtır Tavuk Topları</h4><div class="sp">75 TL</div><div class="sd">Soslu, çıtır kaplama</div></div></div>
-      <div class="side rv"><img src="assets/onion-rings.jpg" alt="Soğan Halkası"/><div class="ov"><h4>Soğan Halkası</h4><div class="sp">75 TL</div><div class="sd">Altın sarısı halkalar</div></div></div>
-      <div class="side rv"><img src="assets/dessert.jpg" alt="Çikolatalı Sufle"/><div class="ov"><h4>Çikolatalı Sufle</h4><div class="sp">125 TL</div><div class="sd">Akışkan sıcak çikolata</div></div></div>
-      <div class="side rv"><img src="assets/pizza-board.jpg" alt="Ban Sosuna Doy"/><div class="ov"><h4>Ban Sosuna Doy</h4><div class="sp">25 TL</div><div class="sd">Ekstra dip sos</div></div></div>
+    <div class="grid">
+
+      <article class="card rv">
+        <div class="stage"><span class="menu-no">MENÜ</span><img src="assets/menu/379.webp" alt="Lazza Menü" loading="lazy"><span class="price">295<small>₺</small></span></div>
+        <div class="card-body"><h3>Lazza Menü</h3><p>Sucuklu Lazza + Parmak Patates (200 gr) + 1 Sos + Pepsi Zero Sugar (33 cl).</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
+      </article>
+
+      <article class="card rv">
+        <div class="stage"><span class="menu-no">MENÜ</span><img src="assets/menu/377.webp" alt="Küçük Boy Pizza Menü" loading="lazy"><span class="price">225<small>₺</small></span></div>
+        <div class="card-body"><h3>Küçük Boy Menü</h3><p>Küçük Boy Pizza + Yan Ürün + 1 Sos + Pepsi Zero Sugar (33 cl). Tek kişilik.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
+      </article>
+
+      <article class="card rv">
+        <div class="stage"><span class="menu-no">TATLI</span><span class="ribbon">🍫 TATLI</span><img src="assets/menu/758.webp" alt="Tatlı Seçimi" loading="lazy"><span class="price">125<small>₺</small></span></div>
+        <div class="card-body"><h3>Tatlı Seçimi</h3><p>1 Adet Sufle veya Çikolatalı Lazza veya Vişneli Çikolatalı Lazza.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
+      </article>
+
+      <article class="card rv">
+        <div class="stage"><span class="menu-no">TATLI</span><img src="assets/menu/742.webp" alt="Dilediğin Çikolatalı Lazza" loading="lazy"><span class="price">160<small>₺</small></span></div>
+        <div class="card-body"><h3>Dilediğin Çikolatalı Lazza</h3><p>Çikolatalı veya Vişneli Çikolatalı Lazza — akışkan çikolata dolgulu.</p><a class="order" href="tel:+902822652004">📞 Sipariş Ver</a></div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -342,13 +278,10 @@
       <span class="kicker">Boyunu Seç</span>
       <h2>Her Sofraya Bir <span class="gold">Boy</span></h2>
     </div>
-    <div class="sizes-wrap">
-      <div class="sizes-photo rv"><img src="assets/pepperoni.jpg" alt="Pizza boyları"/></div>
-      <div class="size-list">
-        <div class="size-row rv"><span class="disc" style="width:78px;height:78px"></span><div><b>Büyük Boy</b><span>8 Dilim · 33 cm · Doyumluk</span></div></div>
-        <div class="size-row rv"><span class="disc" style="width:64px;height:64px"></span><div><b>Orta Boy</b><span>8 Dilim · 25 cm · İkili keyif</span></div></div>
-        <div class="size-row rv"><span class="disc" style="width:50px;height:50px"></span><div><b>Küçük Boy</b><span>4 Dilim · 20 cm · Tek kişilik</span></div></div>
-      </div>
+    <div class="sizes">
+      <div class="size rv"><div class="disc" style="width:92px;height:92px"></div><h4>Büyük Boy</h4><span>8 Dilim · 33 cm</span></div>
+      <div class="size rv"><div class="disc" style="width:74px;height:74px"></div><h4>Orta Boy</h4><span>8 Dilim · 25 cm</span></div>
+      <div class="size rv"><div class="disc" style="width:58px;height:58px"></div><h4>Küçük Boy</h4><span>4 Dilim · 20 cm</span></div>
     </div>
   </div>
 </section>
@@ -360,21 +293,19 @@
       <span class="kicker">Bize Ulaş</span>
       <h2>Sıcak Pizza Bir <span class="gold">Telefon</span> Uzağında</h2>
     </div>
-    <div class="contact-grid">
+    <div class="cgrid">
       <div class="rv">
         <div class="info">
           <div class="row"><div class="ic">📞</div><div><b>Sipariş Hattı</b><a class="tel" href="tel:+902822652004">(0282) 265 20 04</a></div></div>
-          <div class="row"><div class="ic">📍</div><div><b>Adres</b><span>Pizza Lazza — Kapaklı, Tekirdağ</span></div></div>
-          <div class="row"><div class="ic">🕐</div><div><b>Çalışma Saatleri</b><span>Her gün · 11:00 – 23:00</span></div></div>
+          <div class="row"><div class="ic">📍</div><div><b>Adres</b><span>İnönü Mah. Saray Cd. No:2A<br>Kapaklı / Tekirdağ</span></div></div>
+          <div class="row"><div class="ic">🕐</div><div><b>Çalışma Saatleri</b><span>Her gün · 10:00 – 02:00</span></div></div>
           <div class="row"><div class="ic">🍽️</div><div><b>Self Servis</b><span>Fiyatlarımıza KDV dahildir</span></div></div>
         </div>
-        <div class="callbox">
-          <a class="btn btn-gold" href="tel:+902822652004">📞 Ara & Sipariş Ver</a>
-        </div>
+        <div class="callbox"><a class="btn btn-gold" href="tel:+902822652004">📞 Ara & Sipariş Ver</a></div>
       </div>
       <div class="map rv">
         <iframe title="Pizza Lazza Kapaklı Konum" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=Pizza%20Lazza%20Kapakl%C4%B1%20Tekirda%C4%9F&output=embed"></iframe>
+          src="https://www.google.com/maps?q=41.33020243179,27.972028275739&z=17&output=embed"></iframe>
       </div>
     </div>
   </div>
@@ -384,20 +315,21 @@
 <footer>
   <div class="wrap">
     <a class="logo" href="#top"><span class="seal">🍕</span><span>Pizza Lazza<small>KAPAKLI</small></span></a>
-    <p class="serif gold" style="font-size:1.3rem">Buyram Buyram Pizza!</p>
+    <p class="serif gold" style="font-size:1.35rem">Buyram Buyram Pizza!</p>
     <div class="soc">
       <a href="https://www.instagram.com/pizzalazza" target="_blank" rel="noopener" aria-label="Instagram">📸</a>
       <a href="https://www.facebook.com/PizzaLazza" target="_blank" rel="noopener" aria-label="Facebook">👍</a>
+      <a href="https://www.tiktok.com/@pizzalazza" target="_blank" rel="noopener" aria-label="TikTok">🎵</a>
       <a href="tel:+902822652004" aria-label="Telefon">📞</a>
     </div>
-    <small>© 2026 Pizza Lazza Kapaklı · Tüm hakları saklıdır.<br>Fiyatlar değişiklik gösterebilir; güncel bilgi için lütfen arayınız.</small>
+    <small>© 2026 Pizza Lazza Kapaklı · İnönü Mah. Saray Cd. No:2A Kapaklı/Tekirdağ<br>Fiyatlar değişiklik gösterebilir; güncel bilgi için lütfen arayınız.</small>
   </div>
 </footer>
 
-<!-- STICKY MOBILE BAR -->
+<!-- STICKY BAR -->
 <div class="fab">
   <a class="fc" href="tel:+902822652004">📞 Ara & Sipariş Ver</a>
-  <a class="fm" href="https://www.google.com/maps?q=Pizza+Lazza+Kapakl%C4%B1+Tekirda%C4%9F" target="_blank" rel="noopener">📍 Yol Tarifi</a>
+  <a class="fm" href="https://www.google.com/maps?q=41.33020243179,27.972028275739" target="_blank" rel="noopener">📍 Yol Tarifi</a>
 </div>
 
 <script>
