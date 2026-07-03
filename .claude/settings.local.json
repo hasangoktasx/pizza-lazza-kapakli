@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "PowerShell(git config *)",
+      "WebFetch(domain:pizzalazza.com.tr)",
+      "PowerShell(winget install *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.name=\"Pizza Lazza\" -c user.email=\"hasangoktas2021@gmail.com\" commit -q -m \"Pizza Lazza Kapakli tanitim sitesi\")",
+      "Bash(git branch *)"
+    ]
+  }
+}
