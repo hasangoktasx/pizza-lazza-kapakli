@@ -29,8 +29,8 @@
     --ease:cubic-bezier(.22,.61,.36,1);
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  html{scroll-behavior:smooth;overflow-x:hidden;width:100%}
+  body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--cream);line-height:1.6;overflow-x:hidden;width:100%;max-width:100%;-webkit-font-smoothing:antialiased}
   body::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
   h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.08;letter-spacing:-.5px;font-weight:600}
   a{color:inherit;text-decoration:none}
@@ -149,6 +149,51 @@
   .fab .fm{background:rgba(22,38,26,.92);backdrop-filter:blur(8px);color:var(--cream);border:1px solid var(--line)}
   @media(min-width:900px){.fab{display:none}}
 
+  /* ===== MOBILE ===== */
+  @media(max-width:768px){
+    .hero-inner{grid-template-columns:1fr!important}
+  }
+  @media(max-width:620px){
+    .wrap{width:90vw}
+    nav .wrap{padding:9px 0}
+    .logo{font-size:1rem;gap:8px}
+    .logo .seal{width:33px;height:33px;font-size:.98rem}
+    .logo small{font-size:.52rem;letter-spacing:2px}
+    .nav-call{font-size:.78rem;padding:8px 12px;gap:5px}
+    .hero{padding:30px 0 38px}
+    .hero-inner{gap:22px;text-align:center}
+    .badges{justify-content:center;gap:7px}
+    .pill{font-size:.7rem;padding:6px 11px}
+    .hero h1{font-size:clamp(2.5rem,13vw,3.4rem);letter-spacing:-1px}
+    .hero h1 br{display:none}
+    .hero p.lead{margin:16px auto 22px;font-size:1rem}
+    .cta{justify-content:center;gap:10px}
+    .btn{padding:14px 20px;font-size:.98rem}
+    .hero-art{max-width:340px;width:82%;margin:0 auto}
+    .hero-art .glow{inset:0}
+    .hero-tag{position:static;display:inline-flex;margin:0 auto 4px;font-size:.76rem}
+    .strip .marq{font-size:.9rem}
+    section.pad{padding:44px 0}
+    .head{margin-bottom:28px}
+    .head h2{font-size:clamp(1.75rem,8vw,2.3rem)}
+    .head p{font-size:.96rem}
+    .grid{gap:15px;grid-template-columns:1fr}
+    .card-body h3{font-size:1.2rem}
+    .sizes{gap:12px}
+    .cgrid{gap:22px}
+    .info a.tel{font-size:1.25rem}
+    .map,.map iframe{min-height:290px}
+    .callbox .btn-gold{font-size:1.15rem}
+    .fab{width:96vw;gap:8px;bottom:10px}
+    .fab a{padding:14px 8px;font-size:.9rem;gap:6px}
+    footer{padding:38px 0 100px}
+  }
+  @media(max-width:380px){
+    .logo small{display:none}
+    .nav-call{font-size:.72rem;padding:8px 10px}
+    .hero h1{font-size:2.35rem}
+    .fab a{font-size:.82rem}
+  }
   .rv{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
   .rv.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
@@ -170,7 +215,7 @@
     <div class="hero-copy">
       <div class="badges">
         <span class="pill">📍 Kapaklı Şubesi</span>
-        <span class="pill">🧾 Fiyatlara KDV Dahil</span>
+        <span class="pill">🍽️ Gel-Al & Masa Fiyatı</span>
         <span class="pill">🕐 10:00 – 02:00</span>
       </div>
       <h1>Buyram<br>Buyram <em>Pizza!</em></h1>
@@ -202,7 +247,7 @@
     <div class="head rv">
       <span class="kicker">Kampanyalı Menüler</span>
       <h2>Sana En Uygun <span class="gold">Menü</span></h2>
-      <p>Her menüde iştah kabartan pizzalar ve yanında içecek. Fiyatlarımıza KDV dahildir.</p>
+      <p>Her menüde iştah kabartan pizzalar ve yanında içecek. Belirtilen fiyatlar <b style="color:var(--gold)">gel-al ve masa (self servis)</b> fiyatlarıdır; KDV dahildir.</p>
     </div>
 
     <div class="grid">
@@ -233,7 +278,7 @@
       </article>
 
     </div>
-    <p class="note">Fiyatlar değişiklik gösterebilir · Güncel bilgi için: <b>0282 265 20 04</b></p>
+    <p class="note">⚠️ Belirtilen fiyatlar <b>gel-al ve masa fiyatlarıdır</b> · Fiyatlar değişebilir · Güncel bilgi için: <b>0282 265 20 04</b></p>
   </div>
 </section>
 
@@ -299,7 +344,7 @@
           <div class="row"><div class="ic">📞</div><div><b>Sipariş Hattı</b><a class="tel" href="tel:+902822652004">(0282) 265 20 04</a></div></div>
           <div class="row"><div class="ic">📍</div><div><b>Adres</b><span>İnönü Mah. Saray Cd. No:2A<br>Kapaklı / Tekirdağ</span></div></div>
           <div class="row"><div class="ic">🕐</div><div><b>Çalışma Saatleri</b><span>Her gün · 10:00 – 02:00</span></div></div>
-          <div class="row"><div class="ic">🍽️</div><div><b>Self Servis</b><span>Fiyatlarımıza KDV dahildir</span></div></div>
+          <div class="row"><div class="ic">🍽️</div><div><b>Self Servis</b><span>Fiyatlar gel-al & masa fiyatıdır · KDV dahildir</span></div></div>
         </div>
         <div class="callbox"><a class="btn btn-gold" href="tel:+902822652004">📞 Ara & Sipariş Ver</a></div>
       </div>
@@ -328,7 +373,7 @@
 
 <!-- STICKY BAR -->
 <div class="fab">
-  <a class="fc" href="tel:+902822652004">📞 Ara & Sipariş Ver</a>
+  <a class="fc" href="tel:+902822652004">📞 Ara & Sipariş</a>
   <a class="fm" href="https://www.google.com/maps?q=41.33020243179,27.972028275739" target="_blank" rel="noopener">📍 Yol Tarifi</a>
 </div>
 
