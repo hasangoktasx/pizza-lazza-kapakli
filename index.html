@@ -50,19 +50,20 @@
   .nav-call:hover{transform:translateY(-2px);box-shadow:0 10px 22px -8px rgba(240,192,96,.6)}
 
   /* HERO */
-  .hero{position:relative;overflow:hidden;padding:52px 0 60px;background:
-     radial-gradient(90% 70% at 78% 34%,rgba(240,192,96,.22),transparent 60%),
-     radial-gradient(120% 90% at 100% 0,rgba(31,157,84,.28),transparent 55%),
+  .hero{position:relative;overflow:hidden;padding:66px 0 74px;background:
+     radial-gradient(70% 55% at 50% 18%,rgba(240,192,96,.20),transparent 62%),
+     radial-gradient(90% 80% at 100% 0,rgba(31,157,84,.22),transparent 55%),
+     radial-gradient(90% 80% at 0 100%,rgba(31,157,84,.16),transparent 55%),
      linear-gradient(180deg,var(--bg2),var(--bg))}
-  .hero-inner{display:grid;gap:20px;align-items:center;grid-template-columns:1fr}
-  @media(min-width:900px){.hero{padding:20px 0 40px}.hero-inner{grid-template-columns:1.05fr .95fr;min-height:82vh}}
-  .hero-copy{position:relative;z-index:3}
-  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .hero-inner{display:flex;flex-direction:column;align-items:center;text-align:center}
+  @media(min-width:900px){.hero{padding:0}.hero-inner{min-height:74vh;justify-content:center}}
+  .hero-copy{position:relative;z-index:3;max-width:780px}
+  .badges{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}
   .pill{display:inline-flex;align-items:center;gap:7px;font-size:.75rem;font-weight:600;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:7px 13px;border-radius:100px;backdrop-filter:blur(6px)}
   .hero h1{font-size:clamp(2.9rem,10vw,5.4rem);font-weight:700;letter-spacing:-2px}
   .hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold2),var(--gold) 50%,#d59a2f);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p.lead{font-size:clamp(1.02rem,3.4vw,1.25rem);color:var(--muted);max-width:42ch;margin:18px 0 28px}
-  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .hero p.lead{font-size:clamp(1.02rem,3.4vw,1.25rem);color:var(--muted);max-width:46ch;margin:20px auto 30px}
+  .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
   .btn{display:inline-flex;align-items:center;gap:11px;padding:16px 25px;border-radius:100px;font-weight:800;font-size:1.03rem;border:none;cursor:pointer;transition:transform .16s var(--ease),box-shadow .25s,background .2s}
   .btn:active{transform:scale(.96)}
   .btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#3b2600;box-shadow:0 16px 34px -14px rgba(240,192,96,.8)}
@@ -218,17 +219,12 @@
         <span class="pill">🍽️ Gel-Al & Masa Fiyatı</span>
         <span class="pill">🕐 10:00 – 02:00</span>
       </div>
-      <h1>Buyram<br>Buyram <em>Pizza!</em></h1>
+      <h1>Buyram Buyram <em>Pizza!</em></h1>
       <p class="lead">Taptaze hamur, bol malzeme ve dakikasında pişen sıcacık pizzalar. Kapaklı Pizza Lazza'da kaçırılmayacak menü kampanyaları seni bekliyor.</p>
       <div class="cta">
         <a class="btn btn-gold" href="tel:+902822652004">📞 Hemen Sipariş Ver</a>
         <a class="btn btn-line" href="#menu">Menüyü Keşfet</a>
       </div>
-    </div>
-    <div class="hero-art">
-      <span class="hero-tag">🔥 En sevilenler 275₺'den başlıyor</span>
-      <div class="glow"></div>
-      <img src="assets/hero.webp" alt="2 Büyük Boy Pizza + Pepsi menüsü" fetchpriority="high" width="1300" height="650" />
     </div>
   </div>
 </header>
